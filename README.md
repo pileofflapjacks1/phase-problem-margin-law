@@ -45,11 +45,12 @@ This is an empirical law with a partial explanation. It is not a theorem and not
 | `data/` | Structures and measured intensities from the Crystallography Open Database |
 | `results/` | Raw outputs behind every table in the write-up |
 | `multi_form/` | Second study: phasing lysozyme from several crystal forms, with report, plans, code, data and outputs. See `multi_form/README.md` |
+| `ai_solvers/` | Third study: how much two released neural phasing networks (PhAI, GraPhAI) take from the data and how much from what they learned. See `ai_solvers/RESULTS.md` |
 | `benchmark/` | Pilot benchmark for low-resolution phasing: 468 structures with measured data, an information budget per case, a scorer, a no-data control and a baseline. See `benchmark/README.md` |
 
 ## Running
 
-Python 3 with NumPy; `multi_form/` also needs SciPy and gemmi; the `benchmark/` folder also needs gemmi, and its built-shape test needs RDKit (see `requirements.txt`).
+Python 3 with NumPy; `multi_form/` also needs SciPy and gemmi; `ai_solvers/` needs PyTorch and the networks' own files (see its README); the `benchmark/` folder also needs gemmi, and its built-shape test needs RDKit (see `requirements.txt`).
 
 ```
 python3 simulation/margin.py 6 300                 # first margin curve: N atoms, random starts
