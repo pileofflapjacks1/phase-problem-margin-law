@@ -1,5 +1,7 @@
 # How much do AI phasing solvers take from the data? Results, 2026-12-24
 
+Dec 26, 2026 · Joe
+
 **Without the intensities neither network succeeds. With them, both lean at 2 A on a learned expectation of molecules.**
 
 Plan and readings: PLAN.md, written before the runs, with dated amendments. The file was edited in place
